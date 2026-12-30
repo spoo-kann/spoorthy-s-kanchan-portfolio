@@ -87,7 +87,7 @@ I'm always excited to learn, collaborate, and work on meaningful projects!
 
 - 💼 **Portfolio:** https://spoorthy-kanchan-portfolio.netlify.app
 - 🐙 **GitHub:** https://github.com/spoo-kann
-- 🔗 **LinkedIn:** [Add your LinkedIn profile URL here]
+- 🔗 **LinkedIn:** https://www.linkedin.com/in/spoorthy-s-kanchan-99b4ba259
 
 ---
 
